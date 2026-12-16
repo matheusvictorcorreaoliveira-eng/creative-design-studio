@@ -1,0 +1,12 @@
+{
+  "_nota": "Fonte única de dimensões e zonas seguras (margens em px: topo, base, laterais). Zonas são convenções conservadoras; a Meta pode mudá-las: confira o preview do Gerenciador de Anúncios.",
+  "formatos": {
+    "feed": { "largura": 1080, "altura": 1350, "zona": "feed" },
+    "stories": { "largura": 1080, "altura": 1920, "zona": "stories" }
+  },
+  "zonas": {
+    "feed": { "topo": 64, "base": 64, "laterais": 64 },
+    "stories": { "topo": 250, "base": 340, "laterais": 64 },
+    "ads": { "topo": 269, "base": 672, "laterais": 65 }
+  }
+}

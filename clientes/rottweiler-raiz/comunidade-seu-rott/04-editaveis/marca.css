@@ -1,0 +1,29 @@
+:root{--caramelo:#E0843F;--creme:#F4EFE6;--preto:#0D0B0A}
+html,body{margin:0;background:var(--preto)}
+.peca{position:relative;overflow:hidden;width:1080px;color:var(--creme);font-family:'Avenir Next';font-synthesis:none;-webkit-font-smoothing:antialiased}
+.peca>*{position:absolute}
+.foto{left:0;width:1080px;height:1920px;display:block}
+.t{font-family:'DIN Condensed';font-weight:700;text-transform:uppercase;line-height:1;white-space:nowrap}
+.assin{left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
+.assin b{font:700 38px/1 'DIN Condensed';letter-spacing:.14em;text-transform:uppercase}
+.assin span{font:500 29px/1 'Avenir Next'}
+.kicker{left:74px;display:flex;align-items:center;gap:18px;color:var(--caramelo);font:700 40px/1 'DIN Condensed';letter-spacing:.3em}
+.kicker i{width:56px;height:5px;background:var(--caramelo);margin-top:-5px}
+.titulo{left:66px;margin:0}
+.apoio{left:72px;margin:0;font-weight:500;font-size:41px;line-height:1.45;text-shadow:0 1px 14px rgba(8,10,6,.55)}
+.apoio p{margin:0;white-space:nowrap}
+.apoio .destaque{font-weight:700}
+.cta{left:72px;display:flex;align-items:center;gap:20px;height:92px;padding:0 38px;background:var(--caramelo);color:var(--preto);border-radius:6px;font:700 50px/1 'DIN Condensed';letter-spacing:.05em;text-transform:uppercase}
+.cta span{position:relative;top:5px;white-space:nowrap}
+.cta svg{width:46px;height:32px}
+.camada{left:0;top:0;width:1080px;pointer-events:none}
+.ficha{display:flex;align-items:center;gap:14px;height:62px;padding:0 24px;background:rgba(13,11,10,.82);border-radius:4px;font:700 34px/1 'DIN Condensed';letter-spacing:.12em;text-transform:uppercase}
+.ficha span{position:relative;top:4px;white-space:nowrap}
+.ficha em{font-style:normal;color:var(--caramelo);position:relative;top:3px}
+.feed .assin{justify-content:flex-start;gap:26px}
+.feed .assin b{font-size:34px}
+.feed .assin span{font-size:26px;opacity:.85;border-left:2px solid rgba(244,239,230,.45);padding-left:26px;margin-top:-4px}
+.feed .apoio{font-size:36px;line-height:1.42}
+.feed .cta{height:78px;font-size:42px;padding:0 30px}
+.feed .kicker{font-size:36px}
+.titulo .par{margin-left:.022em}

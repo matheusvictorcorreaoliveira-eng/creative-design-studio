@@ -1,0 +1,7 @@
+- [Validação da Creative Design Studio](validacao-cds.md) — protocolo, laboratório e registro de aprendizados; restrições da etapa
+- [Créditos pagos pedem autorização](creditos-pagos-autorizacao.md) — qualquer valor; orçamento por projeto permitido
+- [Skill em operação](operacao-cds.md) — como agir em demandas reais; não alterar a skill sem pedido
+- [Sempre pesquisar referências](referencias-e-acabamento.md) — acabamento máximo; ver antes de criar
+- [Fontes locais no Figma](figma-fontes-locais.md) — nuvem não carrega; usar plugin local no desktop
+- [Preservar o visual nos ajustes](preservar-visual-nos-ajustes.md) — manter a vibe que agradou; não trocar elementos sem avisar
+- [Mockup do usuário é ponto de partida](mockup-do-usuario-e-ponto-de-partida.md) — elevar a pegada, não copiar
